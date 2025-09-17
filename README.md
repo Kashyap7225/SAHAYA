@@ -49,8 +49,8 @@ chmod +x sahaya.py
 
 3. (Optional) Install system-wide:
 ```bash
-python3 sahaya.py --install
-python3 sahaya.py --uninstall  # Remove system installation
+sudo python3 sahaya.py --install
+sudo python3 sahaya.py --uninstall  # Remove system installation
 ```
 
 ##  Usage
